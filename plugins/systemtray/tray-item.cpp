@@ -319,6 +319,7 @@ void TrayItem::getIcon(IconType iconType)
             QDirIterator it(m_iconThemePath, QStringList() << iconName + ".png", QDir::Files, QDirIterator::Subdirectories);
             while (it.hasNext())
             {
+                it.next();
                 icon->addFile(it.filePath());
             }
         }
